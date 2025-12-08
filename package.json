@@ -4,10 +4,10 @@
   "description": "Misc SD resources and a Bootstrap UX starter served via a simple static dev server.",
   "private": true,
   "scripts": {
-    "dev": "cd app && npx http-server -p 8000",
-    "dev:port": "cd app && npx http-server -p"
+    "dev": "cd app && npx live-server --port=8000 --no-browser",
+    "dev:open": "cd app && npx live-server --port=8000"
   },
   "devDependencies": {
-    "http-server": "^14.1.1"
+    "live-server": "^1.2.2"
   }
 }

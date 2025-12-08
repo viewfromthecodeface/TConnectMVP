@@ -1,12 +1,12 @@
 # Misc SD Resources V1 – Bootstrap UX Starter Dev Server
 
 This repo contains miscellaneous resources and a **Bootstrap UX starter**.  
-You can serve the HTML, CSS (Less/CSS), and JavaScript using a simple Node.js static web server.
+You can serve the HTML, CSS (Less/CSS), and JavaScript using a simple Node.js static web server with **automatic hot reload**.
 
 This guide shows you how to:
 
 - Install dependencies
-- Run a local dev server with `npm run dev`
+- Run a local dev server with `npm run dev` (with auto-reload on file changes)
 
 ---
 
@@ -16,16 +16,16 @@ Example layout:
 
 ```text
 Misc-SD-Resources-V1/
-  Bootstrap UX starter/
+  app/
     index.html
     css/
     js/
-    img/
+    less/
   package.json
   README.md
 ```
 
-The `Bootstrap UX starter` folder contains the HTML/CSS/JS that we want to serve.
+The `app` folder contains the HTML/CSS/JS that we want to serve.
 
 ---
 
@@ -52,7 +52,7 @@ cd path/to/Misc-SD-Resources-V1
 npm install
 ```
 
-This installs [`http-server`](https://www.npmjs.com/package/http-server) as a dev dependency.
+This installs [`live-server`](https://www.npmjs.com/package/live-server) as a dev dependency.
 
 ---
 
@@ -66,21 +66,20 @@ npm run dev
 
 This will:
 
-- `cd` into the `Bootstrap UX starter` folder
-- Start `http-server` on port **8000**
+- `cd` into the `app` folder
+- Start `live-server` on port **8000** with hot reload enabled
 
 You should see output like:
 
 ```text
 > misc-sd-resources-v1@1.0.0 dev
-> cd "Bootstrap UX starter" && npx http-server -p 8000
+> cd app && npx live-server --port=8000 --no-browser
 
-Starting up http-server, serving ./
-Available on:
-  http://127.0.0.1:8000
-  http://192.168.x.x:8000
-Hit CTRL-C to stop the server
+Serving "app" at http://127.0.0.1:8000
+Ready for changes
 ```
+
+**Alternative:** Use `npm run dev:open` to automatically open the browser when starting the server.
 
 ---
 
@@ -97,7 +96,9 @@ If your main file isn’t `index.html`, open it directly, for example:
 As you edit HTML, CSS, or JS:
 
 - Save the file
-- Refresh the browser page to see changes
+- **The browser will automatically reload** to show your changes!
+
+> **Hot Reload Enabled:** `live-server` watches your files and automatically refreshes the browser when changes are detected. No manual refresh needed!
 
 ---
 
