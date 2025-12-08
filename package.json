@@ -1,0 +1,13 @@
+{
+  "name": "misc-sd-resources-v1",
+  "version": "1.0.0",
+  "description": "Misc SD resources and a Bootstrap UX starter served via a simple static dev server.",
+  "private": true,
+  "scripts": {
+    "dev": "cd app && npx http-server -p 8000",
+    "dev:port": "cd app && npx http-server -p"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
