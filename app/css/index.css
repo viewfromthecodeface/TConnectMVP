@@ -96,3 +96,32 @@ main, .container, .card-group, .navbar, footer {
     margin-left: 0.25rem; /* fallback spacing; `gap` is still used on row root */
     padding: 0.45rem 0.75rem; /* keep anchor and buttons visually consistent */
 }
+
+/* Cards */
+.card-group .card .card-body h3 {
+    color: #000000;
+}
+
+.card-group .btn-primary {
+    color: #fff;
+    background-color: #6862af;
+    border-color: #272443;
+    font-family: "Poppins", sans-serif;
+    border-radius: 0;
+}
+
+.card-group  .btn:hover {
+    color: #fff;
+    background-color: #37326a;
+    border-color: #272443;
+}
+
+.card-group .btn:focus {
+    background-color: #3a3844;
+}
+  
+.card-group .card {
+    flex: 1;
+    flex-direction: column;
+}
+
